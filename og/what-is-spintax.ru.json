@@ -1,0 +1,11 @@
+{
+  "slug": "what-is-spintax",
+  "lang": "ru",
+  "profile": "landscape",
+  "width": 1200,
+  "height": 630,
+  "template": "spintax-og-landscape",
+  "alt": "Spintax — язык шаблонов: логику вариаций пишут один раз (вы или ИИ), а движок рендерит тысячи уникальных, детерминированных вариантов почти бесплатно.",
+  "bytes": 97871,
+  "sha256": "b79980ee1fd374a0"
+}
